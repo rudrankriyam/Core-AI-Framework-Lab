@@ -1,5 +1,8 @@
 # Core AI Framework Lab
 
+> [!IMPORTANT]
+> **Archived in December 2026.** This app was built against the June 2026 betas and does not compile with Xcode 27.2 or later. For current model recipes and Swift runtime code, use Apple's [coreai-models](https://github.com/apple/coreai-models).
+
 <p align="center">
   <img src="CoreAILab/Core%20AI%20Lab.icon/Assets/Core-AI-Lab-Icon-1024.png" width="120" alt="Core AI Lab app icon">
 </p>
